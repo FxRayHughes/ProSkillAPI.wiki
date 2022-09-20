@@ -30,3 +30,11 @@ data.addAttrib["插件名_源"] = map
 ```
 具体代表着什么 看编辑器 里面写的很清楚
 只需要执行 send 就可以了
+
+### 读取String里的属性
+```java
+Pair<String, Integer> attrs = PlayerEquipsUtils.getAttribute(lower);
+```
+自动过滤颜色 自动去除中文
+返回attribute 和 value
+获取不到就返回null
